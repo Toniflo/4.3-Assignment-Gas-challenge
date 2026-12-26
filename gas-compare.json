@@ -1,0 +1,29 @@
+{
+  "rows": [
+    {
+      "label": "AMOX-2026-001",
+      "beforeGas": 165165,
+      "afterGas": 96133,
+      "saved": 69032,
+      "pct": 41.8
+    },
+    {
+      "label": "PARA-2026-002",
+      "beforeGas": 165153,
+      "afterGas": 96121,
+      "saved": 69032,
+      "pct": 41.8
+    },
+    {
+      "label": "IBUP-2026-003",
+      "beforeGas": 165117,
+      "afterGas": 96085,
+      "saved": 69032,
+      "pct": 41.81
+    }
+  ],
+  "avgBefore": 165145,
+  "avgAfter": 96113,
+  "avgSaved": 69032,
+  "avgPct": 41.8
+}

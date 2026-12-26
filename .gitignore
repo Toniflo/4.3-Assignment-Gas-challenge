@@ -1,0 +1,22 @@
+﻿# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Hardhat build & coverage outputs
+cache/
+artifacts/
+typechain-types/
+coverage/
+coverage.json
+
+# Intermediate report HTML (keep final PDF)
+report.html
+
+# OS & logs
+*.log
+.DS_Store
+Thumbs.db
